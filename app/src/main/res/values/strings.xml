@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">JAM 20</string>
+    <string name="accessibility_service_description">Helps JAM 20 identify the active foreground application so your 20-second eye break overlay dismisses seamlessly back to your app.</string>
+</resources>
